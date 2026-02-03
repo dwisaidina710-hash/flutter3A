@@ -1,6 +1,6 @@
 # 📱 Aplikasi Chat- UAS Pemrograman Mobile
 
-**Nama:** Julio Siringoringo  
+**Nama:** Dwi Saidina
 **Proyek:** uas_pm  
 
 Aplikasi Chat sederhana dengan fitur navigasi halaman detail dan tampilan status pesan centang biru.
